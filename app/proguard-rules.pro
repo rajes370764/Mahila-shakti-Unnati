@@ -1,0 +1,2 @@
+-keep class com.mahila.shakti.data.local.entity.** { *; }
+-keep class com.mahila.shakti.domain.model.** { *; }
